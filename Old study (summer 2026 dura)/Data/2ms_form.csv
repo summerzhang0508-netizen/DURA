@@ -1,0 +1,39 @@
+Timestamp,ppid_full,Please enter your URPP 6-digit ID or the last 6 digits of your student ID,What is your age?,What sex were you assigned at birth?,Are you currently suffering from a neurological condition?,Please specify the neurological condition if you are comfortable in doing so:,What is your handedness?,How often do you play video games?,How often do you use virtual/augmented reality devices? (Choose the lowest number that applies),How often do you play recreational or professional sports? (Choose the lowest number that applies),"Is your vision normal or corrected-to-normal (i.e., you need to wear corrective devices (e.g. glasses, contact lenses) to work at a computer screen)?"
+5/20/2025 13:47,p000,267007,28,Female,No,,right-handed,once a year +,once a month,once a month,normal
+5/21/2025 11:03,p003,575080,20,Female,No,,right-handed,multiple times per week,never,once a month,normal
+5/21/2025 11:56,p004,267034,19,Female,No,,right-handed,once a month,never,multiple times per week,normal
+5/21/2025 12:50,p005,238846,20,Female,No,,right-handed,once a week,once a year +,once a year +,normal
+5/21/2025 13:59,p006,267043,21,Female,No,,right-handed,once a year +,once a year +,once a month,corrected-to-normal
+5/22/2025 12:59,p007,267106,26,Female,No,,right-handed,never,never,once a month,corrected-to-normal
+5/23/2025 11:17,p008,266833,19,Male,No,,right-handed,multiple times per week,once a year +,once a year +,corrected-to-normal
+5/23/2025 12:07,p009,244735,23,Female,No,,right-handed,once a year +,once a year +,multiple times per week,normal
+5/23/2025 12:58,p010,266866,21,Female,No,,right-handed,once a year +,never,once a year +,normal
+5/23/2025 13:51,p011,267181,23,Female,No,,right-handed,never,once a year +,once a year +,normal
+5/27/2025 10:02,p013,737048,21,Female,No,,right-handed,once a month,never,never,corrected-to-normal
+5/30/2025 10:59,p014,267037,26,Female,No,,right-handed,once a month,never,multiple times per week,corrected-to-normal
+5/30/2025 11:47,p015,287040,18,Male,No,,right-handed,once a year +,multiple times per week,once a month,corrected-to-normal
+5/30/2025 13:03,p016,266944,21,Female,No,,right-handed,once a month,never,multiple times per week,normal
+5/30/2025 13:43,p017,402706- student id ,17,Female,No,,right-handed,once a year +,never,multiple times per week,corrected-to-normal
+6/6/2025 11:57,p021,250753,20,Female,No,,right-handed,never,never,once a year +,normal
+6/6/2025 12:53,p022,267241,22,Male,No,,right-handed,once a year +,never,once a month,normal
+6/13/2025 11:01,p023,403597,19,Female,No,,right-handed,never,never,once a year +,normal
+6/13/2025 12:00,p024,145271,19,Female,No,,right-handed,once a week,once a month,once a year +,normal
+6/17/2025 13:03,p026,222549430,21,Male,Yes,,right-handed,once a week,never,once a week,corrected-to-normal
+7/2/2025 11:53,p029j,267058,22,Male,No,,right-handed,once a year +,never,multiple times per week,normal
+7/16/2025 10:59,p031,266881,19,Female,No,,right-handed,never,once a year +,once a year +,corrected-to-normal
+7/16/2025 12:03,p032,266986,28,Female,No,,right-handed,never,never,multiple times per week,normal
+8/6/2025 9:54,p033,yekurpp2025,23,Female,No,,right-handed,never,once a year +,multiple times per week,corrected-to-normal
+8/7/2025 9:56,p034,264010,19,Female,No,,right-handed,multiple times per week,never,once a year +,normal
+8/8/2025 11:57,p035,267346,22,Female,No,,right-handed,once a year +,never,once a month,normal
+8/8/2025 13:03,p036,24377,20,Female,No,,right-handed,once a year +,never,once a month,corrected-to-normal
+8/8/2025 13:53,p037,265717,19,Female,No,,right-handed,once a year +,never,once a month,corrected-to-normal
+9/15/2025 9:07,p042,269425,18,Female,No,,right-handed,once a month,never,once a year +,normal
+9/15/2025 10:00,p043,268231,18,Female,No,,right-handed,once a month,once a year +,once a week,normal
+9/15/2025 10:48,p044,268738,21,Female,No,,right-handed,multiple times per week,never,once a year +,corrected-to-normal
+9/15/2025 11:45,p045,267970,32,Female,No,,right-handed,once a week,once a year +,once a year +,corrected-to-normal
+9/15/2025 1:45,p046,75436,18,Female,No,,right-handed,never,never,once a week,normal
+9/15/2025 1:50,p047,269413,18,Female,No,,right-handed,multiple times a week,once a week,multiple times per week,corrected-to-normal
+9/15/2025 3:00,p048,404040,18,Male,no,,right handed,multiple times a week ,once a year +,many times a week,corrected to normal 
+9/15/2025/4:00:00,p049,267952,18,Female,No,,right-handed,multiple times a week,once a year +,Once a month,normal
+9/16/2025 9:00,p050,267442,17,female,no,,right-handed,rarely ,never,never,corrected to normal 
+,p051,266818,20,Male,no,,right-handed,twice per week,once a year +,once a month,normal
