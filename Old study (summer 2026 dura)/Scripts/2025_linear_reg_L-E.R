@@ -1,4 +1,17 @@
+old_data <- read.csv(
+  "Old study (summer 2026 dura)/Data/2_3_data.csv",
+  stringsAsFactors = FALSE
+)
 
+questionnaire_2m <- read.csv(
+  "Old study (summer 2026 dura)/Data/2ms_form.csv",
+  stringsAsFactors = FALSE
+)
+
+questionnaire_3m <- read.csv(
+  "Old study (summer 2026 dura)/Data/3ms_form.csv",
+  stringsAsFactors = FALSE
+)
 # ============================================================
 # 1. EARLY TRAINING 1: FIRST 2 VALID TRIALS
 # ============================================================
